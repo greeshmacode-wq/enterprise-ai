@@ -182,10 +182,3 @@ Answer quality (Ragas) runs through the FastAPI evaluation endpoint, and the res
 | FastAPI | POST | `/chat/stream` | Streaming chat answer |
 | FastAPI | GET | `/health` | Health check |
 
----
-
-## Future Improvements
-
-- Re-ranking model on top of hybrid search
-- Output guardrails (checking answers, not just questions)
-- Caching for frequent queries
